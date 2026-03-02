@@ -5,6 +5,7 @@ import Hero from "./components/sections/Hero"
 import ProductCard from './components/products/ProductCard'
 
 function App(){
+  //cartCount   
   return(
     <>
       <Navbar brand="DevMarket"/>

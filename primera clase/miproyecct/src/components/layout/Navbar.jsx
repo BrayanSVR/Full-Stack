@@ -5,7 +5,7 @@ export default function Navbar({brand}){
             <ul>
                 <li>Inicio</li>
                 <li>Productos</li>
-                <li>Contactos</li>
+                <li className="bg-blue-600 px-3 py-1 rounded">Contactos</li>
             </ul>
         </nav>
     );
